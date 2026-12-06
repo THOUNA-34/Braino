@@ -31,43 +31,43 @@ The following screenshots show the application workflow, from image upload throu
 
 ### 1. Overview Dashboard
 
-![Braino overview dashboard](docs/images/01-dashboard.png)
+![Braino overview dashboard](docs/images/1.png)
 
 ### 2. MRI Upload, Preview and Analysis
 
-![MRI upload and analysis preview](docs/images/02-mri-upload-analysis.png)
+![MRI upload and analysis preview](docs/images/2.png)
 
 ### 3. Gate and Specialist Model Scores
 
-![Gate and specialist model scores](docs/images/03-model-scores.png)
+![Gate and specialist model scores](docs/images/3.png)
 
 The displayed values are model scores on a 0–1 scale. They are not accuracy percentages or validated diagnostic probabilities.
 
 ### 4. Explainable AI — Grad-CAM
 
-![Original MRI and Grad-CAM heatmap overlay](docs/images/04-gradcam-overlay.png)
+![Original MRI and Grad-CAM heatmap overlay](docs/images/4.png)
 
 Grad-CAM provides a visual explanation of image regions that influenced a model output. It is not a lesion segmentation mask or an independent clinical finding.
 
 ### 5. Inconclusive Prediction and Warning
 
-![Inconclusive gate result and warning](docs/images/05-inconclusive-result.png)
+![Inconclusive gate result and warning](docs/images/5.png)
 
 The application can indicate an inconclusive routing outcome when the configured gate threshold is not met, rather than forcing a specialist prediction.
 
 ### 6. Interactive 3D Brain Reference
 
-![Interactive 3D brain anatomical reference](docs/images/06-3d-brain-viewer.png)
+![Interactive 3D brain anatomical reference](docs/images/6.png)
 
 The 3D view is an anatomical reference. Highlighted regions are approximate projections from a 2D Grad-CAM map and are not patient-specific 3D anatomy.
 
 ### 7. Contextual AI Assistant
 
-![AI assistant contextualized to a selected analysis](docs/images/07-ai-assistant.png)
+![AI assistant contextualized to a selected analysis](docs/images/7.png)
 
 ### 8. Prediction History and Export
 
-![Prediction history and download controls](docs/images/08-prediction-history.png)
+![Prediction history and download controls](docs/images/8.png)
 
 ---
 
