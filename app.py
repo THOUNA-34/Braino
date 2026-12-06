@@ -25,7 +25,7 @@ import streamlit.components.v1 as components
 # EMBEDDED CONFIGURATION  (edit here - nothing below is shown in the UI)
 # ==========================================================================
 # >>> PASTE YOUR GEMINI API KEY BETWEEN THE QUOTES BELOW <<<
-GEMINI_API_KEY = "AQ.Ab8RN6Lmjdk8ijKnXhkrCasU1tBjbP_e1ciOoCKzQm5UosGYxQ"
+GEMINI_API_KEY = " " #insert ur API key here
 GEMINI_MODEL = "gemini-3.8-flash"
 
 # Analysis thresholds - fixed at the maximum of the old slider ranges and applied automatically.
